@@ -1,0 +1,15 @@
+{
+  "name": "justice-chain-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend start\" \"node blockchainbackend/index.js\" \"npm --prefix frontend start\" \".venv\\Scripts\\python.exe -u AI/connect.py\"",
+    "start": "npm --prefix frontend start"
+  },
+  "dependencies": {
+    "react-hot-toast": "^2.5.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
